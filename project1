@@ -1,0 +1,13 @@
+
+package project1.mavenproject1;
+
+/**
+ *
+ * @author 26010796
+ */
+public class Mavenproject1 {
+
+    public static void main(String[] args) {
+        System.out.println("DAKALO OLUGA NEMARANZHE");
+    }
+}
